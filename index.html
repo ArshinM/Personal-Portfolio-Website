@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arshin Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Arshin M</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">🌙</button>
+    </nav>
+</header>
+
+<section id="home">
+    <h1>Hello, I'm Arshin</h1>
+    <p>B.Tech Information Technology Student</p>
+
+    <a href="resume.pdf" download>
+        <button>Download Resume</button>
+    </a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        Passionate IT student interested in Full Stack Development,
+        Java Programming and Problem Solving.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">Java</div>
+    <div class="skill">C</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">MySQL</div>
+    <div class="skill">Git</div>
+    <div class="skill">GitHub</div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div id="projectContainer">
+        Loading Projects...
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+            required>
+
+        <textarea
+            id="message"
+            placeholder="Your Message"
+            required>
+        </textarea>
+
+        <button type="submit">
+            Send
+        </button>
+
+    </form>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

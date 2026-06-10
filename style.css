@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    background:#222;
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.skill{
+    display:inline-block;
+    background:#007bff;
+    color:white;
+    padding:10px;
+    margin:10px;
+    border-radius:5px;
+}
+
+.project-card{
+    background:white;
+    padding:20px;
+    margin:20px auto;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.dark .project-card{
+    background:#1e1e1e;
+}
+
+input,
+textarea{
+    width:80%;
+    padding:10px;
+    margin:10px;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+}
